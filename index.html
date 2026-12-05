@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A polished UI Component Showcase demonstrating common web interface components built with plain HTML, CSS, and vanilla JavaScript.">
+    <title>UI Component Showcase</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Skip to content link for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <!-- Header / Navigation -->
+    <header class="site-header" id="site-header">
+        <div class="header-inner">
+            <div class="header-brand">
+                <svg class="logo" width="28" height="28" viewBox="0 0 28 28" aria-hidden="true">
+                    <rect x="2" y="2" width="10" height="10" rx="2" fill="var(--primary)"/>
+                    <rect x="16" y="2" width="10" height="10" rx="2" fill="var(--success)"/>
+                    <rect x="2" y="16" width="10" height="10" rx="2" fill="var(--warning)"/>
+                    <rect x="16" y="16" width="10" height="10" rx="2" fill="var(--danger)"/>
+                </svg>
+                <span>UI Component Showcase</span>
+            </div>
+            <nav class="header-nav" id="main-nav" aria-label="Main navigation">
+                <a href="#typography">Typography</a>
+                <a href="#buttons">Buttons</a>
+                <a href="#sliders">Sliders</a>
+                <a href="#forms">Forms</a>
+                <a href="#feedback">Feedback</a>
+                <a href="#interactive">Interactive</a>
+                <a href="#cards">Cards</a>
+                <a href="#data">Data</a>
+            </nav>
+            <div class="header-actions">
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Switch to dark theme" title="Toggle theme">
+                    <svg class="theme-icon sun" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+                        <circle cx="10" cy="10" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="10" y1="1" x2="10" y2="4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <line x1="10" y1="16" x2="10" y2="19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <line x1="1" y1="10" x2="4" y2="10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <line x1="16" y1="10" x2="19" y2="10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <line x1="3.5" y1="3.5" x2="5.6" y2="5.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <line x1="14.4" y1="14.4" x2="16.5" y2="16.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <line x1="3.5" y1="16.5" x2="5.6" y2="14.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <line x1="14.4" y1="5.6" x2="16.5" y2="3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <svg class="theme-icon moon" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M17.5 11.5a7 7 0 0 1-9.5-9.5 7 7 0 1 0 9.5 9.5z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                </button>
+                <button class="hamburger-btn" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+                        <line x1="4" y1="6" x2="20" y2="6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="4" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        <line x1="4" y1="18" x2="20" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section" aria-labelledby="hero-heading">
+            <div class="hero-content">
+                <h1 id="hero-heading" class="hero-title">UI Component Showcase</h1>
+                <p class="hero-subtitle">A polished collection of common web interface components — buttons, sliders, forms, feedback widgets, and more — all built with plain HTML, CSS, and vanilla JavaScript. No frameworks, no dependencies.</p>
+                <div class="hero-actions">
+                    <a href="#typography" class="btn btn-primary btn-large">Explore components</a>
+                    <a href="https://github.com/luke_vos/qwen-showcase" class="btn btn-secondary btn-large" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 1: Typography -->
+        <section id="typography" class="component-section" aria-labelledby="typography-heading">
+            <div class="section-header">
+                <h2 id="typography-heading">Typography</h2>
+                <p class="section-desc">Showcasing heading levels, text styles, code blocks, lists, and typographic elements.</p>
+            </div>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Headings</h3>
+                    <p class="muted-label">Heading levels h1 through h6</p>
+                    <h1 style="font-size:1.5rem;margin-top:8px;">Heading 1</h1>
+                    <h2 style="font-size:1.25rem;margin-top:8px;">Heading 2</h2>
+                    <h3 style="font-size:1.1rem;margin-top:8px;">Heading 3</h3>
+                    <h4 style="font-size:1rem;margin-top:8px;">Heading 4</h4>
+                    <h5 style="font-size:0.9rem;margin-top:8px;">Heading 5</h5>
+                    <h6 style="font-size:0.85rem;margin-top:8px;">Heading 6</h6>
+                </div>
+                <div class="card">
+                    <h3>Text Styles</h3>
+                    <p class="muted-label">Inline text formatting elements</p>
+                    <p style="margin-top:8px;">
+                        This is a normal paragraph of text. It spans multiple lines to demonstrate how body text looks with the system font stack and standard line height. The color is set through our CSS custom property for main text.
+                    </p>
+                    <p style="margin-top:8px;margin-bottom:4px;">
+                        <strong>Bold text</strong> for emphasis, <em>italic text</em> for tone, <u>underlined text</u> for links in text, <s>strikethrough text</s> for removals, and <mark>highlighted text</mark> for emphasis.
+                    </p>
+                    <p style="margin-top:8px;">Inline <code>code</code> inside a sentence looks distinct.</p>
+                </div>
+                <div class="card">
+                    <h3>Code Block</h3>
+                    <p class="muted-label">Multi-line code with copy button</p>
+                    <div class="code-block-wrapper">
+                        <pre><code id="config-code">{
+  "name": "qwen-showcase",
+  "version": "1.0.0",
+  "theme": "dark",
+  "features": [
+    "typography",
+    "buttons",
+    "sliders"
+  ]
+}</code></pre>
+                        <button class="btn-copy-code" id="copy-code-btn" aria-label="Copy code to clipboard">Copy</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Blockquote & Lists</h3>
+                    <p class="muted-label">Blockquotes, ordered and unordered lists</p>
+                    <blockquote style="margin-top:8px;">
+                        "The best interfaces are the ones you don't notice."
+                        <cite style="display:block;margin-top:8px;font-style:normal;color:var(--muted);">— Jane Designer</cite>
+                    </blockquote>
+                    <div class="lists-row" style="margin-top:16px;">
+                        <ul>
+                            <li>First unordered item</li>
+                            <li>Second unordered item</li>
+                            <li>Third unordered item</li>
+                        </ul>
+                        <ol>
+                            <li>First ordered item</li>
+                            <li>Second ordered item</li>
+                            <li>Third ordered item</li>
+                        </ol>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Links & Misc Elements</h3>
+                    <p class="muted-label">Interactive text elements and inline tags</p>
+                    <p style="margin-top:8px;"><a href="#typography" class="text-link">This is a styled text link</a> with a visible hover state.</p>
+                    <p style="margin-top:8px;">Press <kbd>Ctrl</kbd> + <kbd>S</kbd> to save.</p>
+                    <p style="margin-top:8px;"><small>This is small print, often used for disclaimers or fine print.</small></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Buttons -->
+        <section id="buttons" class="component-section" aria-labelledby="buttons-heading">
+            <div class="section-header">
+                <h2 id="buttons-heading">Buttons</h2>
+                <p class="section-desc">Variants, sizes, states, and interactive button behaviors.</p>
+            </div>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Button Variants</h3>
+                    <p class="muted-label">Different styles in one row</p>
+                    <div class="button-row" style="margin-top:8px;gap:8px;flex-wrap:wrap;">
+                        <button class="btn btn-primary" data-toast="Primary">Primary</button>
+                        <button class="btn btn-secondary" data-toast="Secondary">Secondary</button>
+                        <button class="btn btn-outline" data-toast="Outline">Outline</button>
+                        <button class="btn btn-ghost" data-toast="Ghost">Ghost</button>
+                        <button class="btn btn-danger" data-toast="Danger">Danger</button>
+                        <button class="btn btn-primary" disabled data-toast="Disabled">Disabled</button>
+                        <button class="btn btn-primary" data-loading="true">
+                            <span class="btn-text">Loading…</span>
+                            <svg class="btn-spinner" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+                                <circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="28" stroke-dashoffset="8" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <button class="btn btn-outline btn-icon-only" aria-label="Toggle heart" data-toast="Heart">
+                            <svg class="heart-icon" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+                                <path d="M9 15.5s-6.5-4.5-6.5-8.5C2.5 4.5 4 3 5.5 3c1 0 2 .5 2.5 1.5C8.5 3.5 9.5 3 10.5 3 12 3 13.5 4.5 13.5 7c0 4-6.5 8.5-6.5 8.5z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            </svg>
+                        </button>
+                        <button class="btn btn-primary" data-toast="With Icon">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" style="margin-right:6px;">
+                                <path d="M3 8h10M8 3l5 5-5 5"/>
+                            </svg>
+                            With icon
+                        </button>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Button Sizes</h3>
+                    <p class="muted-label">Small, medium, and large primary buttons</p>
+                    <div class="size-row" style="margin-top:8px;gap:8px;flex-wrap:wrap;">
+                        <button class="btn btn-primary btn-small" data-toast="Small">Small</button>
+                        <button class="btn btn-primary btn-medium" data-toast="Medium">Medium</button>
+                        <button class="btn btn-primary btn-large" data-toast="Large">Large</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Full Width</h3>
+                    <p class="muted-label">Button spanning the full card width</p>
+                    <button class="btn btn-primary btn-fullwidth" data-toast="Full Width" style="margin-top:8px;">Full Width Button</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Sliders -->
+        <section id="sliders" class="component-section" aria-labelledby="sliders-heading">
+            <div class="section-header">
+                <h2 id="sliders-heading">Sliders</h2>
+                <p class="section-desc">Range inputs styled and enhanced with live value updates.</p>
+            </div>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Basic Slider</h3>
+                    <p class="muted-label">Simple range with live value</p>
+                    <div style="margin-top:12px;">
+                        <label for="slider-basic">Value: <span id="slider-basic-value">50</span></label>
+                        <input type="range" id="slider-basic" min="0" max="100" value="50" aria-describedby="slider-basic-desc">
+                        <span id="slider-basic-desc" class="sr-only">Slider from 0 to 100, currently at 50</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Size Slider</h3>
+                    <p class="muted-label">Controls the size of a box</p>
+                    <div style="margin-top:12px;">
+                        <label for="slider-size">Size: <span id="slider-size-value">80</span>px</label>
+                        <input type="range" id="slider-size" min="20" max="200" value="80" aria-describedby="slider-size-desc">
+                        <div id="slider-size-box" style="background:var(--primary);margin-top:12px;border-radius:var(--radius-sm);transition:width 150ms ease,height 150ms ease;"></div>
+                        <span id="slider-size-desc" class="sr-only">Box size from 20 to 200 pixels, currently 80 pixels</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Price Range (Two Handles)</h3>
+                    <p class="muted-label">Dual range selector</p>
+                    <div style="margin-top:12px;" role="group" aria-label="Price range">
+                        <label>
+                            <span>Min: $<span id="price-min-value">200</span></span>
+                            <input type="range" id="price-min" min="0" max="1000" value="200" style="position:relative;z-index:2;">
+                        </label>
+                        <label style="margin-top:4px;display:block;">
+                            <span>Max: $<span id="price-max-value">800</span></span>
+                            <input type="range" id="price-max" min="0" max="1000" value="800" style="position:relative;z-index:1;">
+                        </label>
+                        <p style="margin-top:8px;font-weight:600;" id="price-range-display">$200 – $800</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Colour Mixer</h3>
+                    <p class="muted-label">Mix RGB values into a colour</p>
+                    <div style="margin-top:12px;">
+                        <label for="color-r">Red: <span id="color-r-val">79</span></label>
+                        <input type="range" id="color-r" min="0" max="255" value="79" style="display:block;width:100%;margin-bottom:4px;">
+                        <label for="color-g">Green: <span id="color-g-val">70</span></label>
+                        <input type="range" id="color-g" min="0" max="255" value="70" style="display:block;width:100%;margin-bottom:4px;">
+                        <label for="color-b">Blue: <span id="color-b-val">229</span></label>
+                        <input type="range" id="color-b" min="0" max="255" value="229" style="display:block;width:100%;margin-bottom:12px;">
+                        <div id="color-swatch" style="width:100%;height:80px;border-radius:var(--radius-md);border:1px solid var(--border);transition:background-color 150ms ease;"></div>
+                        <code id="color-hex" style="margin-top:8px;display:block;text-align:center;cursor:pointer;" tabindex="0" role="button" aria-label="Copy hex colour to clipboard">#4F46E5</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Forms -->
+        <section id="forms" class="component-section" aria-labelledby="forms-heading">
+            <div class="section-header">
+                <h2 id="forms-heading">Forms</h2>
+                <p class="section-desc">A full sign-up form with validation, strength meter, and file upload.</p>
+            </div>
+            <div class="card">
+                <form id="signup-form" novalidate>
+                    <h3 style="margin-bottom:16px;">Sign up (demo)</h3>
+                    <div class="form-grid">
+                        <!-- Full Name -->
+                        <div class="form-group form-full">
+                            <label for="form-name">Full name <span class="required" aria-label="required">*</span></label>
+                            <input type="text" id="form-name" name="name" required minlength="2" aria-describedby="name-error">
+                            <span class="form-error" id="name-error" role="alert"></span>
+                        </div>
+                        <!-- Email -->
+                        <div class="form-group form-full">
+                            <label for="form-email">Email <span class="required" aria-label="required">*</span></label>
+                            <input type="email" id="form-email" name="email" required aria-describedby="email-error">
+                            <span class="form-error" id="email-error" role="alert"></span>
+                        </div>
+                        <!-- Password -->
+                        <div class="form-group form-full">
+                            <label for="form-password">Password <span class="required" aria-label="required">*</span></label>
+                            <div class="password-wrapper">
+                                <input type="password" id="form-password" name="password" required minlength="8" aria-describedby="password-error password-strength-label">
+                                <button type="button" class="password-toggle" aria-label="Show password" tabindex="-1">
+                                    <svg class="eye-open" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+                                        <path d="M1 9s3-6 8-6 8 6 8 6-3 6-8 6-8-6-8-6z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                                        <circle cx="9" cy="9" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                                    </svg>
+                                    <svg class="eye-closed" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="display:none;">
+                                        <path d="M1 9s3-6 8-6 8 6 8 6-3 6-8 6-8-6-8-6z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                                        <path d="M3.5 3.5l11 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="strength-meter" id="strength-meter" aria-live="polite" aria-label="Password strength">
+                                <span class="strength-label" id="password-strength-label">Weak</span>
+                                <div class="strength-bar"><div class="strength-fill" id="strength-fill"></div></div>
+                            </div>
+                            <span class="form-error" id="password-error" role="alert"></span>
+                        </div>
+                        <!-- Age -->
+                        <div class="form-group form-half">
+                            <label for="form-age">Age</label>
+                            <input type="number" id="form-age" name="age" min="13" max="120" aria-describedby="age-error">
+                            <span class="form-error" id="age-error" role="alert"></span>
+                        </div>
+                        <!-- Country -->
+                        <div class="form-group form-half">
+                            <label for="form-country">Country <span class="required" aria-label="required">*</span></label>
+                            <select id="form-country" name="country" required aria-describedby="country-error">
+                                <option value="">Choose…</option>
+                                <option value="US">United States</option>
+                                <option value="CA">Canada</option>
+                                <option value="GB">United Kingdom</option>
+                                <option value="DE">Germany</option>
+                                <option value="JP">Japan</option>
+                                <option value="AU">Australia</option>
+                            </select>
+                            <span class="form-error" id="country-error" role="alert"></span>
+                        </div>
+                        <!-- Date of Birth -->
+                        <div class="form-group form-half">
+                            <label for="form-dob">Date of birth</label>
+                            <input type="date" id="form-dob" name="dob">
+                        </div>
+                        <!-- Bio -->
+                        <div class="form-group form-full">
+                            <label for="form-bio">Bio</label>
+                            <textarea id="form-bio" name="bio" maxlength="200" rows="3" aria-describedby="bio-counter bio-error"></textarea>
+                            <small id="bio-counter" style="color:var(--muted);">0 / 200</small>
+                            <span class="form-error" id="bio-error" role="alert"></span>
+                        </div>
+                        <!-- Interests -->
+                        <div class="form-group form-full">
+                            <label>Interests</label>
+                            <div class="checkbox-row">
+                                <label class="checkbox-label"><input type="checkbox" name="interests" value="Design"> Design</label>
+                                <label class="checkbox-label"><input type="checkbox" name="interests" value="Code"> Code</label>
+                                <label class="checkbox-label"><input type="checkbox" name="interests" value="Music"> Music</label>
+                                <label class="checkbox-label"><input type="checkbox" name="interests" value="Sports"> Sports</label>
+                            </div>
+                        </div>
+                        <!-- Plan -->
+                        <div class="form-group form-full">
+                            <label>Plan <span class="required" aria-label="required">*</span></label>
+                            <div class="radio-card-group" role="radiogroup" aria-label="Select plan">
+                                <label class="radio-card"><input type="radio" name="plan" value="Free" checked> <span>Free</span></label>
+                                <label class="radio-card"><input type="radio" name="plan" value="Pro"> <span>Pro</span></label>
+                                <label class="radio-card"><input type="radio" name="plan" value="Team"> <span>Team</span></label>
+                            </div>
+                            <span class="form-error" id="plan-error" role="alert"></span>
+                        </div>
+                        <!-- Newsletter -->
+                        <div class="form-group form-half">
+                            <label>Newsletter</label>
+                            <label class="toggle-switch">
+                                <input type="checkbox" name="newsletter" id="form-newsletter" role="switch">
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <!-- Avatar -->
+                        <div class="form-group form-half">
+                            <label for="form-avatar">Avatar</label>
+                            <div class="file-drop-zone" id="file-drop-zone">
+                                <span id="file-info" style="color:var(--muted);">Drop or click to select an image…</span>
+                            </div>
+                            <input type="file" id="form-avatar" name="avatar" accept="image/*" style="display:none;">
+                        </div>
+                        <!-- Terms -->
+                        <div class="form-group form-full">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="terms" id="form-terms" required aria-describedby="terms-error">
+                                I agree to the terms
+                            </label>
+                            <span class="form-error" id="terms-error" role="alert"></span>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                        <button type="reset" class="btn btn-outline">Reset</button>
+                    </div>
+                </form>
+                <!-- Success / Results area -->
+                <div id="form-success" style="display:none;" aria-live="polite">
+                    <div class="alert alert-success" style="margin-top:16px;">
+                        <strong>Success!</strong> Form submitted successfully.
+                    </div>
+                    <div class="code-block-wrapper">
+                        <pre><code id="form-results"></code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Feedback -->
+        <section id="feedback" class="component-section" aria-labelledby="feedback-heading">
+            <div class="section-header">
+                <h2 id="feedback-heading">Feedback</h2>
+                <p class="section-desc">Alerts, progress bars, spinners, badges, skeletons, tooltips, and toasts.</p>
+            </div>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>Alerts</h3>
+                    <p class="muted-label">Info, success, warning, error with close</p>
+                    <div style="margin-top:8px;" id="alerts-container">
+                        <div class="alert alert-info" data-alert="info">
+                            <svg class="alert-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="8" y1="6" x2="8" y2="11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="4" r="0.8" fill="currentColor"/></svg>
+                            <strong>Info</strong>
+                            <span>Something you should know.</span>
+                            <button class="alert-close" aria-label="Close alert">×</button>
+                        </div>
+                        <div class="alert alert-success" data-alert="success">
+                            <svg class="alert-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <strong>Success</strong>
+                            <span>Operation completed.</span>
+                            <button class="alert-close" aria-label="Close alert">×</button>
+                        </div>
+                        <div class="alert alert-warning" data-alert="warning">
+                            <svg class="alert-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3L1 14h14L8 3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><line x1="8" y1="7" x2="8" y2="10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="8" cy="11.5" r="0.7" fill="currentColor"/></svg>
+                            <strong>Warning</strong>
+                            <span>Proceed with caution.</span>
+                            <button class="alert-close" aria-label="Close alert">×</button>
+                        </div>
+                        <div class="alert alert-danger" data-alert="danger">
+                            <svg class="alert-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="6" y1="6" x2="10" y2="10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="10" y1="6" x2="6" y2="10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                            <strong>Error</strong>
+                            <span>Something went wrong.</span>
+                            <button class="alert-close" aria-label="Close alert">×</button>
+                        </div>
+                    </div>
+                    <button class="btn btn-secondary btn-small" id="restore-alerts" style="margin-top:8px;">Restore alerts</button>
+                </div>
+                <div class="card">
+                    <h3>Progress Bar</h3>
+                    <p class="muted-label">Animated progress with ARIA</p>
+                    <div style="margin-top:8px;">
+                        <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+                            <span>Progress</span>
+                            <span id="progress-label">0%</span>
+                        </div>
+                        <div role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-labelledby="progress-label" class="progress-bar-track">
+                            <div class="progress-bar-fill" id="progress-fill"></div>
+                        </div>
+                        <div style="margin-top:8px;display:flex;gap:8px;">
+                            <button class="btn btn-primary btn-small" id="progress-start">Start</button>
+                            <button class="btn btn-outline btn-small" id="progress-reset">Reset</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Spinners & Badges</h3>
+                    <p class="muted-label">Loading indicators and status labels</p>
+                    <div style="margin-top:12px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
+                        <div class="spinner spinner-small" aria-label="Loading small"></div>
+                        <div class="spinner spinner-medium" aria-label="Loading medium"></div>
+                        <div class="spinner spinner-large" aria-label="Loading large"></div>
+                    </div>
+                    <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap;">
+                        <span class="badge badge-neutral">Neutral</span>
+                        <span class="badge badge-primary">Primary</span>
+                        <span class="badge badge-success">Success</span>
+                        <span class="badge badge-warning">Warning</span>
+                        <span class="badge badge-danger">Danger</span>
+                        <span class="notification-bell" style="position:relative;display:inline-flex;align-items:center;">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                                <path d="M15 7a5 5 0 0 0-10 0c0 5-2 7-2 7h14s-2-2-2-7"/>
+                                <path d="M9.5 17a1.5 1.5 0 0 0 3 0"/>
+                            </svg>
+                            <span class="notification-count">3</span>
+                        </span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Skeleton Loader</h3>
+                    <p class="muted-label">Placeholder with shimmer animation</p>
+                    <div id="skeleton-card" style="margin-top:8px;">
+                        <div class="skeleton-shimmer">
+                            <div class="skeleton-avatar"></div>
+                            <div class="skeleton-line skeleton-title"></div>
+                            <div class="skeleton-line"></div>
+                            <div class="skeleton-line"></div>
+                        </div>
+                    </div>
+                    <div id="real-card" style="display:none;margin-top:8px;">
+                        <div style="display:flex;align-items:center;gap:12px;">
+                            <div style="width:40px;height:40px;border-radius:50%;background:var(--primary);"></div>
+                            <div>
+                                <p style="font-weight:600;margin:0;">Sample Content</p>
+                                <small style="color:var(--muted);">Loaded successfully</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="margin-top:8px;display:flex;gap:8px;">
+                        <button class="btn btn-primary btn-small" id="load-content">Load content</button>
+                        <button class="btn btn-outline btn-small" id="reset-skeleton">Reset</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Tooltips</h3>
+                    <p class="muted-label">Contextual hints on hover/focus</p>
+                    <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;">
+                        <button class="btn btn-secondary tooltip" data-tooltip="Top tooltip" data-tooltip-position="top" aria-label="Tooltip above">Top</button>
+                        <button class="btn btn-secondary tooltip" data-tooltip="Bottom tooltip" data-tooltip-position="bottom" aria-label="Tooltip below">Bottom</button>
+                        <button class="btn btn-secondary tooltip" data-tooltip="Right tooltip" data-tooltip-position="right" aria-label="Tooltip on right">Right</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Toast Notifications</h3>
+                    <p class="muted-label">Trigger toast messages of each type</p>
+                    <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;">
+                        <button class="btn btn-secondary btn-small" data-toast-type="info">Info</button>
+                        <button class="btn btn-success btn-small" data-toast-type="success">Success</button>
+                        <button class="btn btn-warning btn-small" data-toast-type="warning">Warning</button>
+                        <button class="btn btn-danger btn-small" data-toast-type="danger">Danger</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Toast container (shared) -->
+            <div id="toast-container" class="toast-container" aria-live="polite" aria-label="Notifications"></div>
+        </section>
+
+        <!-- Section 6: Interactive -->
+        <section id="interactive" class="component-section" aria-labelledby="interactive-heading">
+            <div class="section-header">
+                <h2 id="interactive-heading">Interactive</h2>
+                <p class="section-desc">Tabs, accordion, modal, dropdown, and carousel with full keyboard support.</p>
+            </div>
+            <div class="card-grid">
+                <!-- Tabs -->
+                <div class="card form-full-span">
+                    <h3>Tabs</h3>
+                    <p class="muted-label">Tabbed content with ARIA roles</p>
+                    <div role="tablist" style="margin-top:12px;display:flex;gap:0;border-bottom:2px solid var(--border);position:relative;">
+                        <button role="tab" aria-selected="true" aria-controls="tabpanel-overview" id="tab-overview" class="tab-btn" data-tab="overview">Overview</button>
+                        <button role="tab" aria-selected="false" aria-controls="tabpanel-features" id="tab-features" class="tab-btn" data-tab="features">Features</button>
+                        <button role="tab" aria-selected="false" aria-controls="tabpanel-settings" id="tab-settings" class="tab-btn" data-tab="settings">Settings</button>
+                    </div>
+                    <div role="tabpanel" aria-labelledby="tab-overview" id="tabpanel-overview" class="tab-panel">
+                        <p style="margin-top:16px;">This showcase demonstrates a wide variety of UI components that you might use in any web application. Each component is built with plain HTML, CSS, and vanilla JavaScript — no frameworks required. The goal is to provide reusable patterns that work everywhere.</p>
+                    </div>
+                    <div role="tabpanel" aria-labelledby="tab-features" id="tabpanel-features" class="tab-panel" style="display:none;">
+                        <p style="margin-top:16px;">This project includes typography helpers, eight button variants, four slider demos including a dual-range selector, a complete sign-up form with validation, feedback widgets, interactive components, card layouts, and sortable, searchable data tables. Every feature is responsive and accessible.</p>
+                    </div>
+                    <div role="tabpanel" aria-labelledby="tab-settings" id="tabpanel-settings" class="tab-panel" style="display:none;">
+                        <p style="margin-top:16px;">You can toggle between light and dark themes by clicking the theme button in the header. Preferences are saved to localStorage so your choice persists across visits. The page follows the operating system's color-scheme setting on first visit.</p>
+                    </div>
+                </div>
+
+                <!-- Accordion -->
+                <div class="card form-full-span">
+                    <h3>Accordion</h3>
+                    <p class="muted-label">Collapsible FAQ panels</p>
+                    <div style="margin-top:12px;" role="region" aria-label="Frequently asked questions">
+                        <div class="accordion-item">
+                            <button class="accordion-btn" aria-expanded="false">
+                                <span>What is this showcase?</span>
+                                <svg class="accordion-chevron" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </button>
+                            <div class="accordion-panel" role="region">
+                                <p style="margin-top:12px;">This is a demonstration website that showcases common UI components. It's designed to be a reference for building web interfaces without any frameworks or build tools.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-btn" aria-expanded="false">
+                                <span>Does it support dark mode?</span>
+                                <svg class="accordion-chevron" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </button>
+                            <div class="accordion-panel" role="region">
+                                <p style="margin-top:12px;">Yes! There's a theme toggle in the header that switches between light and dark themes. Your choice is saved in localStorage and remembered on return visits.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-btn" aria-expanded="false">
+                                <span>Is it accessible?</span>
+                                <svg class="accordion-chevron" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </button>
+                            <div class="accordion-panel" role="region">
+                                <p style="margin-top:12px;">Every component is built with accessibility in mind. All interactive elements are keyboard-navigable, ARIA roles and attributes are set appropriately, and screen readers are supported throughout.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-btn" aria-expanded="false">
+                                <span>Can I use this in my project?</span>
+                                <svg class="accordion-chevron" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            </button>
+                            <div class="accordion-panel" role="region">
+                                <p style="margin-top:12px;">Absolutely. This project is licensed under MIT. Feel free to copy, modify, and use any component in your own projects. The code is clean and well-commented.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modal -->
+                <div class="card">
+                    <h3>Modal Dialog</h3>
+                    <p class="muted-label">Centered dialog with backdrop</p>
+                    <div style="margin-top:8px;">
+                        <button class="btn btn-primary" id="open-modal-btn">Open modal</button>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Dropdown Menu</h3>
+                    <p class="muted-label">Keyboard-navigable options</p>
+                    <div style="margin-top:8px;position:relative;">
+                        <button class="btn btn-secondary" id="dropdown-btn">Options</button>
+                        <div class="dropdown-menu" id="dropdown-menu" role="menu" style="display:none;">
+                            <button class="dropdown-item" role="menuitem" data-action="Edit">Edit</button>
+                            <button class="dropdown-item" role="menuitem" data-action="Duplicate">Duplicate</button>
+                            <button class="dropdown-item" role="menuitem" data-action="Archive">Archive</button>
+                            <button class="dropdown-item" role="menuitem" data-action="Delete" style="color:var(--danger);">Delete</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="card form-full-span">
+                    <h3>Carousel</h3>
+                    <p class="muted-label">Sliding slides with auto-play and swipe</p>
+                    <div style="margin-top:12px;position:relative;overflow:hidden;border-radius:var(--radius-md);" role="region" aria-label="Image carousel" aria-roledescription="carousel">
+                        <div class="carousel-track" id="carousel-track">
+                            <div class="carousel-slide" style="background:linear-gradient(135deg,#4f46e5,#7c3aed);" role="group" aria-roledescription="slide" aria-label="Slide 1 of 4">
+                                <h3 style="font-size:1.5rem;color:#fff;">Welcome</h3>
+                                <p style="color:rgba(255,255,255,0.85);">Explore all our components below.</p>
+                            </div>
+                            <div class="carousel-slide" style="background:linear-gradient(135deg,#059669,#0891b2);" role="group" aria-roledescription="slide" aria-label="Slide 2 of 4">
+                                <h3 style="font-size:1.5rem;color:#fff;">Components</h3>
+                                <p style="color:rgba(255,255,255,0.85);">From buttons to data tables and everything in between.</p>
+                            </div>
+                            <div class="carousel-slide" style="background:linear-gradient(135deg,#d97706,#dc2626);" role="group" aria-roledescription="slide" aria-label="Slide 3 of 4">
+                                <h3 style="font-size:1.5rem;color:#fff;">Interactive</h3>
+                                <p style="color:rgba(255,255,255,0.85);">Tabs, accordions, modals, carousels — all keyboard accessible.</p>
+                            </div>
+                            <div class="carousel-slide" style="background:linear-gradient(135deg,#0284c7,#6366f1);" role="group" aria-roledescription="slide" aria-label="Slide 4 of 4">
+                                <h3 style="font-size:1.5rem;color:#fff;">Responsive</h3>
+                                <p style="color:rgba(255,255,255,0.85);">Looks great on every screen size, from phones to desktops.</p>
+                            </div>
+                        </div>
+                        <button class="carousel-btn carousel-prev" aria-label="Previous slide" style="position:absolute;top:50%;left:8px;transform:translateY(-50%);z-index:2;background:rgba(0,0,0,0.3);color:#fff;border:none;padding:8px 12px;border-radius:var(--radius-sm);cursor:pointer;">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 3l-5 5 5 5"/></svg>
+                        </button>
+                        <button class="carousel-btn carousel-next" aria-label="Next slide" style="position:absolute;top:50%;right:8px;transform:translateY(-50%);z-index:2;background:rgba(0,0,0,0.3);color:#fff;border:none;padding:8px 12px;border-radius:var(--radius-sm);cursor:pointer;">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3l5 5-5 5"/></svg>
+                        </button>
+                        <div class="carousel-dots" id="carousel-dots" style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:2;"></div>
+                    </div>
+                    <div style="margin-top:8px;display:flex;gap:8px;justify-content:center;">
+                        <button class="btn btn-secondary btn-small" id="carousel-pause" style="display:none;">Pause</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Cards -->
+        <section id="cards" class="component-section" aria-labelledby="cards-heading">
+            <div class="section-header">
+                <h2 id="cards-heading">Cards</h2>
+                <p class="section-desc">Filterable card grid with gradients, badges, and hover effects.</p>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px;justify-content:center;">
+                <button class="btn btn-primary filter-btn" data-filter="all">All</button>
+                <button class="btn btn-outline filter-btn" data-filter="Design">Design</button>
+                <button class="btn btn-outline filter-btn" data-filter="Code">Code</button>
+                <button class="btn btn-outline filter-btn" data-filter="Music">Music</button>
+            </div>
+            <div class="card-grid" id="card-grid">
+                <div class="card card-item" data-category="Design">
+                    <div class="card-image" style="background:linear-gradient(135deg,#f472b6,#a855f7);">
+                        <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="rgba(255,255,255,0.2)"/></svg>
+                    </div>
+                    <div class="card-body">
+                        <span class="badge badge-primary">Design</span>
+                        <h3 style="margin-top:8px;">Color Palette Generator</h3>
+                        <p class="card-desc">Generate beautiful color combinations with smart algorithms.</p>
+                    </div>
+                    <div class="card-footer">
+                        <span>Maya Chen</span>
+                        <span>Mar 15, 2025</span>
+                        <a href="#" class="text-link" onclick="event.preventDefault()">Read more</a>
+                    </div>
+                </div>
+                <div class="card card-item" data-category="Code">
+                    <div class="card-image" style="background:linear-gradient(135deg,#3b82f6,#06b6d4);">
+                        <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="12" width="24" height="24" rx="4" fill="rgba(255,255,255,0.2)"/></svg>
+                    </div>
+                    <div class="card-body">
+                        <span class="badge badge-primary">Code</span>
+                        <h3 style="margin-top:8px;">CSS Grid Playground</h3>
+                        <p class="card-desc">Build and preview CSS Grid layouts visually, no code needed.</p>
+                    </div>
+                    <div class="card-footer">
+                        <span>Sam Patel</span>
+                        <span>Feb 28, 2025</span>
+                        <a href="#" class="text-link" onclick="event.preventDefault()">Read more</a>
+                    </div>
+                </div>
+                <div class="card card-item" data-category="Music">
+                    <div class="card-image" style="background:linear-gradient(135deg,#f59e0b,#ef4444);">
+                        <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><polygon points="24,8 40,38 8,38" fill="rgba(255,255,255,0.2)"/></svg>
+                    </div>
+                    <div class="card-body">
+                        <span class="badge badge-primary">Music</span>
+                        <h3 style="margin-top:8px;">Synth Wave Maker</h3>
+                        <p class="card-desc">Create retro-inspired synthwave tracks right in your browser.</p>
+                    </div>
+                    <div class="card-footer">
+                        <span>Leo Rivera</span>
+                        <span>Jan 10, 2025</span>
+                        <a href="#" class="text-link" onclick="event.preventDefault()">Read more</a>
+                    </div>
+                </div>
+                <div class="card card-item" data-category="Design">
+                    <div class="card-image" style="background:linear-gradient(135deg,#10b981,#14b8a6);">
+                        <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="24" rx="16" ry="12" fill="rgba(255,255,255,0.2)"/></svg>
+                    </div>
+                    <div class="card-body">
+                        <span class="badge badge-primary">Design</span>
+                        <h3 style="margin-top:8px;">Icon Library Builder</h3>
+                        <p class="card-desc">Design and export a custom icon library for your project.</p>
+                    </div>
+                    <div class="card-footer">
+                        <span>Ava Torres</span>
+                        <span>Apr 2, 2025</span>
+                        <a href="#" class="text-link" onclick="event.preventDefault()">Read more</a>
+                    </div>
+                </div>
+                <div class="card card-item" data-category="Code">
+                    <div class="card-image" style="background:linear-gradient(135deg,#8b5cf6,#ec4899);">
+                        <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 24h32M24 8v32" stroke="rgba(255,255,255,0.2)" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <div class="card-body">
+                        <span class="badge badge-primary">Code</span>
+                        <h3 style="margin-top:8px;">Regex Visualizer</h3>
+                        <p class="card-desc">Type a regular expression and see it matched against live text.</p>
+                    </div>
+                    <div class="card-footer">
+                        <span>Jake Wu</span>
+                        <span>May 1, 2025</span>
+                        <a href="#" class="text-link" onclick="event.preventDefault()">Read more</a>
+                    </div>
+                </div>
+                <div class="card card-item" data-category="Music">
+                    <div class="card-image" style="background:linear-gradient(135deg,#0ea5e9,#6366f1);">
+                        <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="10" width="28" height="28" rx="14" fill="rgba(255,255,255,0.2)"/></svg>
+                    </div>
+                    <div class="card-body">
+                        <span class="badge badge-primary">Music</span>
+                        <h3 style="margin-top:8px;">Ambient Soundscapes</h3>
+                        <p class="card-desc">Mix ambient sounds for focus, relaxation, or sleep.</p>
+                    </div>
+                    <div class="card-footer">
+                        <span>Zara Khan</span>
+                        <span>Jun 8, 2025</span>
+                        <a href="#" class="text-link" onclick="event.preventDefault()">Read more</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Data -->
+        <section id="data" class="component-section" aria-labelledby="data-heading">
+            <div class="section-header">
+                <h2 id="data-heading">Data</h2>
+                <p class="section-desc">Sortable, searchable employee table with formatted data.</p>
+            </div>
+            <div class="card">
+                <div class="table-controls" style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px;">
+                    <input type="search" id="table-search" placeholder="Search…" class="table-search" aria-label="Search table" style="flex:1;min-width:150px;">
+                    <span id="table-count" style="color:var(--muted);font-size:0.875rem;">Showing 10 of 10</span>
+                </div>
+                <div class="table-container">
+                    <table class="data-table" id="employee-table" aria-label="Employee data table">
+                        <thead>
+                            <tr>
+                                <th data-column="name" style="cursor:pointer;" scope="col">Name <span class="sort-arrow" aria-hidden="true"></span></th>
+                                <th data-column="role" style="cursor:pointer;" scope="col">Role <span class="sort-arrow" aria-hidden="true"></span></th>
+                                <th data-column="department" style="cursor:pointer;" scope="col">Department <span class="sort-arrow" aria-hidden="true"></span></th>
+                                <th data-column="start_date" style="cursor:pointer;" scope="col">Start date <span class="sort-arrow" aria-hidden="true"></span></th>
+                                <th data-column="salary" style="cursor:pointer;" scope="col">Salary <span class="sort-arrow" aria-hidden="true"></span></th>
+                                <th data-column="status" style="cursor:pointer;" scope="col">Status <span class="sort-arrow" aria-hidden="true"></span></th>
+                            </tr>
+                        </thead>
+                        <tbody id="employee-tbody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p class="footer-content">
+            <span id="footer-year"></span> UI Component Showcase. Released under the MIT License.
+            <a href="#site-header" class="text-link">Back to top</a>
+        </p>
+    </footer>
+
+    <!-- Modal Dialog -->
+    <div class="modal-overlay" id="modal-overlay" style="display:none;" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close-btn" aria-label="Close dialog">×</button>
+            <h3 id="modal-title" style="margin-bottom:12px;">Confirm Action</h3>
+            <p style="margin-bottom:24px;">Are you sure you want to proceed with this action? This is a demo and no data will be sent anywhere.</p>
+            <div class="modal-actions">
+                <button class="btn btn-secondary" id="modal-cancel">Cancel</button>
+                <button class="btn btn-primary" id="modal-confirm">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>
